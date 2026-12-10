@@ -25,4 +25,4 @@ reelsmith-project = { workspace = true }
 reelsmith-render = { workspace = true }
 reelsmith-gpu = { workspace = true }
 pollster = "1"
-wgpu = { version = "30", features = ["wgsl", "metal", "vulkan", "dx12", "gles"] }
+wgpu = { version = "31", features = ["wgsl", "metal", "vulkan", "dx12", "gles"] }
