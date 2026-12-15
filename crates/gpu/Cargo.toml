@@ -16,7 +16,7 @@ reelsmith-geom = { workspace = true }
 reelsmith-project = { workspace = true }
 reelsmith-render = { workspace = true }
 reelsmith-time = { workspace = true }
-wgpu = { version = "30", default-features = false, features = ["wgsl"] }
+wgpu = { version = "31", default-features = false, features = ["wgsl"] }
 log = { workspace = true }
 pollster = "1"
 tempfile = "3"
@@ -27,6 +27,6 @@ pollster = "1"
 tempfile = "3"
 reelsmith-export = { workspace = true }
 image = { version = "0.25", default-features = false, features = ["png"] }
-wgpu = { version = "30", features = ["wgsl", "metal", "vulkan", "dx12", "gles"] }
+wgpu = { version = "31", features = ["wgsl", "metal", "vulkan", "dx12", "gles"] }
 reelsmith-media = { workspace = true }
 reelsmith-time = { workspace = true }
